@@ -1,0 +1,107 @@
+.zone-card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-top: 4px solid;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.zone-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+.zone-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.zone-icon {
+  font-size: 32px;
+}
+
+.zone-title {
+  font-size: 18px;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.zone-stats {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.zone-count {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+}
+
+.zone-count .current {
+  font-size: 36px;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+.zone-count .separator {
+  font-size: 24px;
+  color: #95a5a6;
+}
+
+.zone-count .capacity {
+  font-size: 24px;
+  color: #7f8c8d;
+}
+
+.zone-percentage {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 12px;
+  background: #ecf0f1;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.progress-fill {
+  height: 100%;
+  transition: width 0.5s ease, background-color 0.3s ease;
+  border-radius: 6px;
+}
+
+.zone-status {
+  display: flex;
+  justify-content: center;
+}
+
+.status-badge {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.status-badge.available {
+  background: #d5f4e6;
+  color: #27ae60;
+}
+
+.status-badge.warning {
+  background: #fef5e7;
+  color: #f39c12;
+}
+
+.status-badge.full {
+  background: #fadbd8;
+  color: #e74c3c;
+}

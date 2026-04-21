@@ -1,0 +1,172 @@
+.control-panel {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.control-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.section-title {
+  font-size: 16px;
+  color: #2c3e50;
+  font-weight: 600;
+  margin: 0;
+}
+
+.button-group {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.control-button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: white;
+}
+
+.control-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.control-button.start {
+  background: linear-gradient(135deg, #2ecc71, #27ae60);
+}
+
+.control-button.start:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(46, 204, 113, 0.4);
+}
+
+.control-button.stop {
+  background: linear-gradient(135deg, #f39c12, #e67e22);
+}
+
+.control-button.stop:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(243, 156, 18, 0.4);
+}
+
+.control-button.step {
+  background: linear-gradient(135deg, #3498db, #2980b9);
+}
+
+.control-button.step:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+}
+
+.control-button.reset {
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+}
+
+.control-button.reset:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(231, 76, 60, 0.4);
+}
+
+.agent-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.agent-button {
+  padding: 15px;
+  border: 2px solid #ecf0f1;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: left;
+}
+
+.agent-button:hover:not(:disabled) {
+  border-color: #667eea;
+  transform: translateX(5px);
+}
+
+.agent-button.active {
+  border-color: #667eea;
+  background: linear-gradient(135deg, #667eea15, #764ba215);
+}
+
+.agent-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.agent-label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 4px;
+}
+
+.agent-description {
+  font-size: 12px;
+  color: #7f8c8d;
+}
+
+.speed-selector {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.speed-button {
+  padding: 12px;
+  border: 2px solid #ecf0f1;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.speed-button:hover {
+  border-color: #667eea;
+  transform: translateY(-2px);
+}
+
+.speed-button.active {
+  border-color: #667eea;
+  background: linear-gradient(135deg, #667eea15, #764ba215);
+}
+
+.speed-icon {
+  font-size: 20px;
+}
+
+.speed-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+@media (max-width: 768px) {
+  .button-group {
+    grid-template-columns: 1fr;
+  }
+  
+  .speed-selector {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
